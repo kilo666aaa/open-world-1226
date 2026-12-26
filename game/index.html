@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>潮汐邮差 · 群岛来信</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="game">
+<canvas id="sea" width="1152" height="720" aria-label="潮汐邮差群岛世界"></canvas>
+<header><div class="brand"><small>THE TIDELINE POST</small><h1>潮汐邮差<span>群岛来信</span></h1></div><div id="tide"></div><button id="chartbtn">航海图 M</button></header>
+<section id="journal"></section>
+<section id="place"></section>
+<div id="toast"></div>
+<div id="prompt"></div>
+<aside id="mapbox"><div>群岛航线 <span>点击海图自动航行</span></div><canvas id="minimap" width="238" height="166"></canvas></aside>
+<footer><span>WASD / 方向键 · 移动</span><span>鼠标 · 指定航点</span><span>E · 交互</span><span>Shift · 扬帆</span><span>M · 海图</span><button id="restart">重新出航 R</button></footer>
+<section id="chart" hidden><div class="charthead"><div><small>ARCHIPELAGO / FIELD NOTES</small><h2>把远方，送到彼此身旁。</h2></div><button id="closechart">收起海图 M</button></div><canvas id="bigmap" width="820" height="420"></canvas><div id="mapnotes"></div></section>
+<section id="ending" hidden></section>
+</main>
+<script src="world.js"></script>
+<script src="art.js"></script>
+<script src="engine.js"></script>
+<script src="render.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>
